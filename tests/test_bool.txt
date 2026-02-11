@@ -1,0 +1,7 @@
+bool b;
+b := not 0;
+b;
+(5 > 3) and (2 < 4);
+(5 < 3) or (2 < 4);
+not false;
+true and false;

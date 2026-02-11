@@ -1,0 +1,5 @@
+s : string = Total=50.5
+string = Total=50.5
+b : bool = true
+s : string = b=true
+string = b=true

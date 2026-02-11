@@ -1,0 +1,45 @@
+a : float = 3
+b : float = 4
+c : float = 6
+float = 3
+float = 4
+float = 6
+float = 20
+float = 512
+int = 1
+float = 2.5
+bool = true
+bool = false
+bool = true
+bool = true
+bool = true
+bool = true
+float = 1
+float = -1
+float = 1
+bool = true
+bool = false
+bool = true
+bool = false
+x : bool = true
+bool = true
+s : string = hola
+string = hola
+t : string =  adios
+u : string = hola adios
+string = hola adios
+msg : string = Total=50.5
+string = Total=50.5
+n : int = 7
+int = 7
+bb : bool = true
+bool = true
+str2 : string = true=true
+string = true=true
+sub : string = ol
+string = ol
+float = 14
+float = 20
+float = 512
+float = -6
+float = -6

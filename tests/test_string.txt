@@ -1,0 +1,7 @@
+string s;
+bool b;
+s := "Total=" + 5 + 0.5;
+s;
+b := (2 < 3);
+s := "b=" + b;
+s;

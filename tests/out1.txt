@@ -1,0 +1,4 @@
+a : float = 14
+float = 14
+s : string = hola
+string = hola
